@@ -1,6 +1,6 @@
 Markus:
-1. junctions
-2. slow down in curves (dot product)
+[ ] junctions
+[x] slow down in curves (dot product)
 
 Luis:
 1. Abstandshalter verbessern
